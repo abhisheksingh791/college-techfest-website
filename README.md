@@ -1,465 +1,657 @@
-::: {align="center"}
-# College Technical Fest
+# College TechFest Website
 
-### Management Website
+> **Repository:** `college-techfest-website`\
+> **Description:** Team project for planning and building the college
+> fest website.
 
-**A collaborative student project to plan, build, and manage a college
-technical fest website.**
-
-```{=html}
-<p>
-```
-`<img src="https://img.shields.io/badge/Project-Academic%20%7C%20Learning-2563eb?style=for-the-badge" alt="Academic project">`{=html}
-`<img src="https://img.shields.io/badge/Version-1.0-7c3aed?style=for-the-badge" alt="Version 1.0">`{=html}
-`<img src="https://img.shields.io/badge/Status-In%20Development-f59e0b?style=for-the-badge" alt="In development">`{=html}
-```{=html}
-</p>
-```
-*Built collaboratively with GitHub for code management and Asana for
-project planning.*
-:::
+A collaborative web-development project for designing, developing,
+testing, and presenting a modern website for a college technical
+festival. The website will help students discover the fest, explore
+events, view the schedule, and register for activities.
 
 ------------------------------------------------------------------------
 
-## Overview
+## Table of Contents
 
-The **College Technical Fest Management Website** is an academic team
-project designed to give students a simple online platform to explore
-technical-fest events and register for activities. A basic
-administrative view is also planned for demonstrating registration
-management.
+-   [Project Overview](#project-overview)
+-   [Project Objectives](#project-objectives)
+-   [Planned Website Features](#planned-website-features)
+-   [Technology Stack](#technology-stack)
+-   [Project Structure](#project-structure)
+-   [Team Activities and Task Plan](#team-activities-and-task-plan)
+-   [Database Plan](#database-plan)
+-   [Database Schema](#database-schema)
+-   [How to Run the Project](#how-to-run-the-project)
+-   [GitHub Team Workflow](#github-team-workflow)
+-   [Testing Checklist](#testing-checklist)
+-   [Team Responsibilities](#team-responsibilities)
+-   [Contribution Guidelines](#contribution-guidelines)
+-   [Future Improvements](#future-improvements)
 
-Alongside website development, the team will practise a professional
-collaborative workflow:
+------------------------------------------------------------------------
 
--   **GitHub** --- source code, version history, Issues, labels,
-    milestones and Pull Requests.
--   **Asana** --- task planning, team responsibilities, deadlines,
-    dependencies and progress monitoring.
+## Project Overview
 
-> **Learning focus:** Collaborative Project Planning and Monitoring
-> using GitHub and Asana.
+The **College TechFest Website** is a team-based project that
+demonstrates the complete workflow of planning and building a college
+technical-fest website. Team members will collaborate using Git and
+GitHub, divide development tasks, create user-friendly pages, test the
+website, and maintain project documentation.
 
-## Project at a Glance
+The visual direction is a modern, high-contrast interface using a dark
+navy base, lime accents, clear typography, responsive navigation, event
+cards, and subtle interactions. The final design and content should
+reflect the actual college fest.
 
-  ------------------------ -------------------------------
-  **Project type**         Academic / Learning Project
-  **Domain**               College Event Management
-  **Repository**           `college-techfest-website`
-  **Development status**   In Development
-  **Version control**      Git + GitHub
-  **Project planning**     Asana
-  **Institution**          Add college / university name
-  **Academic session**     Add academic session
-  ------------------------ -------------------------------
+## Project Objectives
 
-## Planned Features
+1.  Build a clean, attractive, and responsive college fest website.
+2.  Present fest information, technical events, schedules, and
+    registration details in one place.
+3.  Practise HTML, CSS, JavaScript, and collaborative development.
+4.  Learn Git and GitHub repository management.
+5.  Understand task planning, issue tracking, code reviews, and team
+    communication.
+6.  Plan how website data can be stored and managed using a database if
+    a backend is added.
+7.  Test the website on different screen sizes and browsers.
 
-```{=html}
-<table>
-```
-```{=html}
-<tr>
-```
-```{=html}
-<td width="50%">
-```
-### Home Page
+## Planned Website Features
 
-A landing page with fest name, dates, announcements and navigation.
+  -----------------------------------------------------------------------
+  Section / Feature                   Description
+  ----------------------------------- -----------------------------------
+  Home / Hero                         Fest name, tagline, date, venue,
+                                      and a prominent call-to-action
 
-```{=html}
-</td>
-```
-```{=html}
-<td width="50%">
-```
-### Event Listing
+  About                               Introduction to the fest, its
+                                      purpose, and highlights
 
-A collection of technical events with names, dates and descriptions.
+  Events                              Event cards with title, category,
+                                      description, date, and registration
+                                      link
 
-```{=html}
-</td>
-```
-```{=html}
-</tr>
-```
-```{=html}
-<tr>
-```
-```{=html}
-<td width="50%">
-```
-### Student Registration
+  Schedule                            Day-wise or time-wise event
+                                      schedule
 
-A form to collect student details and selected event.
+  Registration                        Form for participant details and
+                                      selected event
 
-```{=html}
-</td>
-```
-```{=html}
-<td width="50%">
-```
-### Login Page
+  Gallery                             Photos and highlights from the fest
 
-A basic login interface for the project demonstration.
+  Contact                             Organising team contact details and
+                                      enquiry form
 
-```{=html}
-</td>
-```
-```{=html}
-</tr>
-```
-```{=html}
-<tr>
-```
-```{=html}
-<td width="50%">
-```
-### Admin View
+  Navigation                          Responsive menu with links to the
+                                      main sections
 
-A simple view to display sample registration information.
+  Footer                              College details, useful links, and
+                                      social links
+  -----------------------------------------------------------------------
 
-```{=html}
-</td>
-```
-```{=html}
-<td width="50%">
-```
-### Responsive Layout
+> These are planned features. Update this list as features are
+> implemented or changed.
 
-Pages planned to work on desktop and mobile screens.
+## Technology Stack
 
-```{=html}
-</td>
-```
-```{=html}
-</tr>
-```
-```{=html}
-</table>
-```
-### Feature progress
+### Initial front-end version
 
-  Feature                     Status
-  --------------------------- -----------
-  Home page                   `Planned`
-  Event listing               `Planned`
-  Student registration        `Planned`
-  Login page                  `Planned`
-  Admin view                  `Planned`
-  Testing and documentation   `Planned`
+-   **HTML5** --- page structure and content.
+-   **CSS3** --- layout, responsive design, colours, and animations.
+-   **JavaScript** --- navigation, form validation, and interactive
+    behaviour.
+-   **Git** --- version control.
+-   **GitHub** --- remote repository, issues, branches, and pull
+    requests.
+-   **Visual Studio Code** --- recommended code editor.
 
-Update these statuses as the team completes each feature.
+### Optional full-stack extension
 
-## Technology & Tools
+If the team implements server-side registration and an admin panel, it
+may add:
 
-  Area                 Technology
-  -------------------- ---------------------------
-  Frontend             HTML, CSS, JavaScript
-  Backend              To be decided by the team
-  Database             To be decided by the team
-  Version control      Git
-  Code collaboration   GitHub
-  Project planning     Asana
+-   **PHP** --- server-side application logic.
+-   **MySQL** --- relational database.
+-   **Apache / XAMPP** --- local development server.
 
-> The backend and database have not yet been finalised. Update this
-> section when the team makes its technology decisions.
+The actual stack should be recorded here once the team finalises it. Do
+not add backend configuration to the project unless the backend is
+implemented.
 
-## How the Team Workflow Works
+## Project Structure
 
-``` mermaid
-flowchart TD
-    A["Plan requirements in Asana"] --> B["Create GitHub Issues"]
-    B --> C["Assign owner and deadline"]
-    C --> D["Create a feature branch"]
-    D --> E["Develop and test the feature"]
-    E --> F["Commit and push changes"]
-    F --> G["Open a Pull Request"]
-    G --> H{"Review approved?"}
-    H -- "Changes required" --> E
-    H -- "Approved" --> I["Merge into main"]
-    I --> J["Update Asana task"]
-    J --> K["Monitor progress and deliver"]
-```
-
-## Getting Started
-
-### 1. Prerequisites
-
-Install the following tools before starting:
-
-  ---------------------------------------------------------------------------------------
-  Tool                    Purpose                 Link
-  ----------------------- ----------------------- ---------------------------------------
-  Git                     Version control on your [Download
-                          computer                Git](https://git-scm.com/downloads)
-
-  Visual Studio Code      Code editor             [Download VS
-                          (recommended)           Code](https://code.visualstudio.com/)
-
-  GitHub account          Host and collaborate on [Create
-                          code                    account](https://github.com/signup)
-
-  Asana account           Plan and track project  [Open Asana](https://asana.com/)
-                          work                    
-  ---------------------------------------------------------------------------------------
-
-### 2. Clone this repository
-
-Open PowerShell, Command Prompt, or the VS Code terminal and run:
-
-``` bash
-git clone https://github.com/USERNAME/college-techfest-website.git
-```
-
-Replace `USERNAME` with the GitHub account or organisation that owns
-this repository.
-
-### 3. Open the project folder
-
-``` bash
-cd college-techfest-website
-code .
-```
-
-If the `code` command is not available, open Visual Studio Code and
-select **File → Open Folder**.
-
-### 4. Run the current project
-
-When the team adds `index.html`, open it in a browser. If you use the VS
-Code Live Server extension:
-
-1.  Open the project folder in VS Code.
-2.  Open `index.html`.
-3.  Right-click inside the file.
-4.  Select **Open with Live Server**.
-
-Additional setup instructions should be added here if a backend or
-database is introduced.
-
-## Suggested Repository Structure
+Suggested structure for the initial static website:
 
 ``` text
 college-techfest-website/
 │
-├── README.md
-├── index.html
+├── index.html                 # Main landing page
+├── README.md                  # Project documentation
+│
+├── assets/
+│   ├── images/                # Logos, banners, event images
+│   ├── icons/                 # Icons and small graphics
+│   └── fonts/                 # Local font files (if used)
+│
 ├── css/
-│   └── style.css
+│   ├── style.css              # Main styles
+│   └── responsive.css         # Responsive layouts (optional)
+│
 ├── js/
-│   └── script.js
-├── images/
+│   ├── main.js                # Navigation and UI interactions
+│   └── validation.js          # Form validation (optional)
+│
+├── pages/                     # Additional HTML pages (optional)
+│   ├── events.html
+│   ├── schedule.html
+│   └── contact.html
+│
 └── docs/
-    └── project-notes.md
+    ├── project-plan.md        # Scope, goals, and timeline
+    ├── meeting-notes.md       # Team meeting records
+    └── database-design.md     # ER diagram and schema notes
 ```
 
-*This is a suggested starting structure. The team can update it as the
-project grows.*
+If the team chooses a PHP/MySQL backend, extend the structure like this:
 
-## Git Workflow
+``` text
+college-techfest-website/
+│
+├── index.php                  # Application entry page
+├── config/
+│   └── database.php           # Database connection (never commit credentials)
+│
+├── includes/
+│   ├── header.php
+│   └── footer.php
+│
+├── actions/
+│   ├── register.php           # Registration form handler
+│   └── contact.php            # Contact form handler
+│
+├── admin/                     # Admin pages (access-controlled)
+├── database/
+│   ├── schema.sql             # Table definitions
+│   └── sample-data.sql        # Optional demo records
+│
+├── assets/
+├── css/
+├── js/
+├── docs/
+└── README.md
+```
 
-Use a separate branch for each feature. Avoid making routine feature
-changes directly on `main`.
+Use the structure that matches the code actually present in the
+repository. The optional backend folders do not need to be created for a
+static-only submission.
 
-### Step 1 --- Get the latest code
+## Team Activities and Task Plan
+
+The project can be completed in the following phases. Create GitHub
+Issues for individual tasks and assign each issue to one team member.
+
+  -----------------------------------------------------------------------
+  Phase                   Activity                Expected Output
+  ----------------------- ----------------------- -----------------------
+  1\. Planning            Decide fest purpose,    Project plan
+                          target users, scope,    
+                          pages, and features     
+
+  2\. Research            Review college fest     Reference list
+                          websites and collect    
+                          design references       
+
+  3\. UI/UX               Prepare sitemap,        Approved design
+                          wireframes, colour      
+                          palette, and page       
+                          layout                  
+
+  4\. Repository setup    Create GitHub           Shared repository
+                          repository, README,     
+                          folders, and team       
+                          access                  
+
+  5\. Front-end           Build page structure    Working page structure
+  development             using HTML              
+
+  6\. Styling             Add typography,         Styled website
+                          colours, spacing,       
+                          cards, and responsive   
+                          layouts                 
+
+  7\. Interactivity       Add menu behaviour,     Interactive website
+                          scrolling, and          
+                          client-side validation  
+
+  8\. Backend/database    Design tables and       Data-backed forms
+  (optional)              connect forms to the    
+                          database                
+
+  9\. Integration         Review and merge team   Integrated project
+                          branches                
+
+  10\. Testing            Check links, forms,     Test checklist
+                          responsiveness, and     
+                          browser behaviour       
+
+  11\. Deployment         Publish the completed   Live website link
+                          website                 
+
+  12\. Presentation       Demonstrate features,   Final demonstration
+                          workflow, and each      
+                          member's contribution   
+  -----------------------------------------------------------------------
+
+### Suggested GitHub Issues
+
+Create issues such as:
+
+-   `[Planning] Finalise website requirements`
+-   `[Design] Prepare homepage wireframe`
+-   `[Frontend] Create responsive navigation`
+-   `[Frontend] Build hero and About sections`
+-   `[Frontend] Create event cards`
+-   `[Frontend] Add fest schedule`
+-   `[Frontend] Build registration form`
+-   `[Testing] Test mobile and desktop layouts`
+-   `[Documentation] Update README and project report`
+-   `[Deployment] Publish the website`
+
+Use labels such as `planning`, `design`, `frontend`, `backend`,
+`database`, `testing`, `documentation`, and `good first issue`.
+
+## Database Plan
+
+### Does the initial website need a database?
+
+A website made only with HTML, CSS, and JavaScript can display sample
+event information without a database. A database becomes useful when the
+team wants to save registrations, manage events, store schedules,
+receive enquiries, or provide an admin dashboard.
+
+For a full-stack extension, **MySQL** is a suitable relational database.
+The following is a proposed design, not an assertion that the database
+has already been created.
+
+### Proposed database name
+
+``` sql
+college_techfest
+```
+
+### Proposed tables
+
+  -----------------------------------------------------------------------
+  Table                   Purpose                 Example fields
+  ----------------------- ----------------------- -----------------------
+  `users`                 Admin or organiser      `user_id`, `name`,
+                          accounts                `email`,
+                                                  `password_hash`, `role`
+
+  `events`                Technical and           `event_id`, `title`,
+                          non-technical events    `description`,
+                                                  `category`, `venue`,
+                                                  `event_date`,
+                                                  `capacity`
+
+  `registrations`         Student registrations   `registration_id`,
+                          for events              `event_id`,
+                                                  `participant_name`,
+                                                  `email`, `phone`,
+                                                  `college`,
+                                                  `registered_at`,
+                                                  `status`
+
+  `schedule`              Event timetable         `schedule_id`,
+                                                  `event_id`,
+                                                  `start_time`,
+                                                  `end_time`, `venue`
+
+  `contact_messages`      Website enquiries       `message_id`, `name`,
+                                                  `email`, `subject`,
+                                                  `message`, `created_at`
+  -----------------------------------------------------------------------
+
+### Relationship overview
+
+-   One event can have many registrations.
+-   Each registration belongs to one event.
+-   An event can have one or more schedule entries.
+-   Admin users manage event and schedule information.
+-   Contact messages are stored independently of event registrations.
+
+``` text
+EVENTS
+  |
+  | 1-to-many
+  v
+REGISTRATIONS
+
+EVENTS
+  |
+  | 1-to-many
+  v
+SCHEDULE
+
+USERS (admin / organiser)
+  |
+  | manages
+  v
+EVENTS and SCHEDULE
+
+CONTACT_MESSAGES (independent enquiries)
+```
+
+### Example MySQL schema
+
+The following is a starter schema. Review and adapt field lengths,
+constraints, and business rules before using it in a live application.
+
+``` sql
+CREATE DATABASE IF NOT EXISTS college_techfest;
+USE college_techfest;
+
+CREATE TABLE users (
+    user_id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(150) NOT NULL UNIQUE,
+    password_hash VARCHAR(255) NOT NULL,
+    role ENUM('admin', 'organiser') NOT NULL DEFAULT 'organiser',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE events (
+    event_id INT AUTO_INCREMENT PRIMARY KEY,
+    title VARCHAR(150) NOT NULL,
+    description TEXT,
+    category VARCHAR(80),
+    venue VARCHAR(150),
+    event_date DATE,
+    capacity INT,
+    status ENUM('draft', 'published', 'completed')
+        NOT NULL DEFAULT 'draft',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE registrations (
+    registration_id INT AUTO_INCREMENT PRIMARY KEY,
+    event_id INT NOT NULL,
+    participant_name VARCHAR(120) NOT NULL,
+    email VARCHAR(150) NOT NULL,
+    phone VARCHAR(20),
+    college VARCHAR(150),
+    registered_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    status ENUM('pending', 'confirmed', 'cancelled')
+        NOT NULL DEFAULT 'pending',
+    CONSTRAINT fk_registration_event
+        FOREIGN KEY (event_id) REFERENCES events(event_id)
+        ON DELETE CASCADE,
+    UNIQUE KEY uq_event_participant_email (event_id, email)
+);
+
+CREATE TABLE schedule (
+    schedule_id INT AUTO_INCREMENT PRIMARY KEY,
+    event_id INT NOT NULL,
+    start_time DATETIME NOT NULL,
+    end_time DATETIME NOT NULL,
+    venue VARCHAR(150),
+    CONSTRAINT fk_schedule_event
+        FOREIGN KEY (event_id) REFERENCES events(event_id)
+        ON DELETE CASCADE
+);
+
+CREATE TABLE contact_messages (
+    message_id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(120) NOT NULL,
+    email VARCHAR(150) NOT NULL,
+    subject VARCHAR(180),
+    message TEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+```
+
+### Sample database operations
+
+``` sql
+-- Add an event
+INSERT INTO events (title, description, category, venue, event_date, capacity, status)
+VALUES (
+    'Web Development Challenge',
+    'Build a responsive website within the given time.',
+    'Technical',
+    'Computer Lab 1',
+    '2026-12-15',
+    50,
+    'published'
+);
+
+-- Display published events
+SELECT event_id, title, category, event_date, venue
+FROM events
+WHERE status = 'published'
+ORDER BY event_date;
+
+-- Display registrations with their event names
+SELECT
+    r.registration_id,
+    r.participant_name,
+    r.email,
+    e.title AS event_title,
+    r.status
+FROM registrations r
+JOIN events e ON e.event_id = r.event_id
+ORDER BY r.registered_at DESC;
+```
+
+### Database setup (optional backend)
+
+1.  Install XAMPP or another local PHP/MySQL environment.
+2.  Start Apache and MySQL.
+3.  Open phpMyAdmin.
+4.  Create or import the `college_techfest` database.
+5.  Run the SQL from `database/schema.sql`.
+6.  Configure the database connection locally.
+7.  Test event listing and registration with sample data.
+
+**Security requirements:**
+
+-   Never commit database passwords, API keys, or private configuration
+    files.
+-   Keep local credentials in an ignored configuration file or
+    environment variables.
+-   Store passwords using a secure password-hashing function such as
+    PHP's `password_hash()`.
+-   Use prepared statements for database queries.
+-   Validate data on the server, not only in browser JavaScript.
+-   Protect admin pages with authentication and role checks.
+-   Collect only the participant information that the project genuinely
+    needs.
+
+## How to Run the Project
+
+### Option A: Static HTML/CSS/JavaScript
+
+1.  Clone the repository:
+
+    ``` bash
+    git clone https://github.com/USERNAME/college-techfest-website.git
+    ```
+
+2.  Open the project folder:
+
+    ``` bash
+    cd college-techfest-website
+    ```
+
+3.  Open the folder in Visual Studio Code:
+
+    ``` bash
+    code .
+    ```
+
+4.  Open `index.html` in a browser, or use the VS Code Live Server
+    extension.
+
+### Option B: PHP/MySQL version
+
+1.  Install and start Apache and MySQL using XAMPP.
+
+2.  Place the project inside the XAMPP `htdocs` directory.
+
+3.  Create the database and import the SQL schema.
+
+4.  Update the local database configuration.
+
+5.  Open the local project URL in your browser, for example:
+
+    ``` text
+    http://localhost/college-techfest-website/
+    ```
+
+The PHP/MySQL steps apply only after the backend has been implemented.
+
+## GitHub Team Workflow
+
+### 1. Clone the repository
 
 ``` bash
-git switch main
-git pull origin main
+git clone https://github.com/USERNAME/college-techfest-website.git
+cd college-techfest-website
 ```
 
-### Step 2 --- Create a feature branch
+### 2. Create a branch for your task
 
 ``` bash
-git switch -c feature/homepage
+git checkout -b feature/homepage
 ```
 
-Suggested branch names:
+Use descriptive branch names, for example:
 
-``` bash
-git switch -c feature/event-listing
-git switch -c feature/registration-form
-git switch -c feature/login-page
-```
+-   `feature/event-cards`
+-   `feature/registration-form`
+-   `fix/mobile-navigation`
+-   `docs/update-readme`
 
-### Step 3 --- Make changes and check status
-
-Edit your files, save them, then run:
-
-``` bash
-git status
-```
-
-### Step 4 --- Stage and commit
+### 3. Save and commit your work
 
 ``` bash
 git add .
-git commit -m "Add homepage layout"
+git commit -m "Add responsive homepage layout"
 ```
 
-Use a short, meaningful commit message describing your changes.
-
-### Step 5 --- Push your branch
+### 4. Push your branch
 
 ``` bash
 git push -u origin feature/homepage
 ```
 
-Use your actual branch name if it is different.
-
-### Step 6 --- Create a Pull Request
+### 5. Create a Pull Request
 
 1.  Open the repository on GitHub.
-2.  Select **Compare & pull request**, or go to **Pull requests → New
-    pull request**.
-3.  Set the base branch to `main` and compare it with your feature
-    branch.
-4.  Describe what you changed and how you tested it.
-5.  Create the Pull Request.
-6.  Ask a teammate to review your code.
-7.  Merge after approval and required checks.
+2.  Select **Compare & pull request**.
+3.  Explain what you changed and mention the related Issue.
+4.  Ask a teammate to review the code.
+5.  Resolve feedback and merge after approval.
 
-### Step 7 --- Update local `main`
+Avoid making all changes directly on the `main` branch. Pull the latest
+changes before starting a new task:
 
 ``` bash
-git switch main
+git checkout main
 git pull origin main
 ```
 
-## GitHub Project Management
-
-Use GitHub Issues to record features, tasks and bugs.
-
-### Suggested Issues
-
--   [ ] Create the home page.
--   [ ] Build the event listing page.
--   [ ] Create the student registration form.
--   [ ] Design the login page.
--   [ ] Create the admin view.
--   [ ] Test navigation and form validation.
--   [ ] Prepare project documentation.
-
-### Suggested Labels
-
-  Label             Use
-  ----------------- ------------------------------------------
-  `frontend`        User interface and browser-side work
-  `backend`         Server-side work
-  `bug`             Something that does not work as expected
-  `documentation`   README and project documents
-  `testing`         Test cases and quality checks
-  `priority-high`   Work needing urgent attention
-
-### Suggested Milestones
-
-  Milestone                Expected outcome
-  ------------------------ --------------------------------------------
-  UI Design Complete       Main page layouts are ready
-  Core Features Complete   Planned pages and features are implemented
-  Testing Complete         Key features have been tested
-  Final Submission         Documentation and demonstration are ready
-
-## Asana Project Planning
-
-Create an Asana project named **College Tech Fest Website**.
-
-### Suggested workflow sections
-
-`To Do` → `In Progress` → `Review / Testing` → `Completed`
-
-### Suggested tasks
-
-  -----------------------------------------------------------------------
-  Task                                Example subtasks
-  ----------------------------------- -----------------------------------
-  Design the home page                Plan layout · Create header · Add
-                                      fest information
-
-  Build event listing                 Create event cards · Add event
-                                      details · Check mobile layout
-
-  Build registration form             Add fields · Validate required
-                                      fields · Show confirmation
-
-  Prepare testing                     Test navigation · Test form
-                                      validation · Record bugs
-
-  Prepare final report                Add screenshots · Explain tools ·
-                                      Write conclusion
-  -----------------------------------------------------------------------
-
-Assign each task to one responsible team member and set a realistic due
-date. Add dependencies only when one task genuinely needs another task
-to finish first.
-
-## Team Members & Responsibilities
-
-Replace the sample entries below with your actual team details.
-
-  Team member   Responsibility             GitHub username
-  ------------- -------------------------- -----------------
-  Member 1      Team Leader / Reviewer     `@username`
-  Member 2      Frontend Developer         `@username`
-  Member 3      Backend / Data Developer   `@username`
-  Member 4      Tester / Documenter        `@username`
-
 ## Testing Checklist
 
-Use this checklist during testing and before the final demonstration.
+-   [ ] Website opens without errors.
+-   [ ] Navigation links go to the correct sections or pages.
+-   [ ] Layout works on mobile, tablet, and desktop.
+-   [ ] Images load and have suitable alternative text.
+-   [ ] Buttons and calls-to-action work.
+-   [ ] Forms show useful validation messages.
+-   [ ] Event and schedule information is accurate.
+-   [ ] No broken links or missing assets.
+-   [ ] Browser console has no unexpected errors.
+-   [ ] If a backend exists, registration data is saved correctly.
+-   [ ] If a database exists, invalid input and duplicate registrations
+    are handled.
+-   [ ] No passwords or secret configuration values are committed.
 
--   [ ] Home page opens correctly.
--   [ ] Navigation links work.
--   [ ] Event information is displayed correctly.
--   [ ] Registration form validates required fields.
--   [ ] Login interface displays correctly.
--   [ ] Admin view displays the intended demonstration data.
--   [ ] Pages are checked on desktop and mobile screen sizes.
--   [ ] Changes are reviewed before merging into `main`.
+## Team Responsibilities
 
-## Project Links
+Assign one or more responsibilities to each member. Replace the sample
+roles with actual names.
 
-Add the actual links when they are available.
+  -----------------------------------------------------------------------
+  Role                    Responsibility          Assigned member
+  ----------------------- ----------------------- -----------------------
+  Project Coordinator     Track tasks, meetings,  To be assigned
+                          deadlines, and          
+                          integration             
 
-  Resource                Link
-  ----------------------- ------------------------------
-  GitHub repository       `Add repository URL`
-  Asana project           `Add Asana project URL`
-  Project demonstration   `Add demo URL, if available`
+  UI/UX Designer          Wireframes, visual      To be assigned
+                          style, layout, and      
+                          usability               
+
+  Frontend Developer      HTML, CSS, JavaScript,  To be assigned
+                          and responsive pages    
+
+  Backend / Database      Server logic, database  To be assigned
+  Developer               design, and form        
+                          handling                
+
+  Tester / Documentation  Test cases, bug         To be assigned
+  Lead                    reports, README, and    
+                          project report          
+  -----------------------------------------------------------------------
+
+One student can handle more than one role depending on team size.
 
 ## Contribution Guidelines
 
-We welcome contributions from all assigned team members.
+1.  Pick an Issue before starting a task.
+2.  Create a separate branch for your work.
+3.  Keep commits small and use meaningful commit messages.
+4.  Do not overwrite another member's work without discussion.
+5.  Test your changes before opening a Pull Request.
+6.  Explain your changes clearly in the Pull Request.
+7.  Update documentation when features or setup steps change.
+8.  Never commit passwords, private keys, or personal participant data.
 
-1.  Create a separate feature branch for your work.
-2.  Keep commits focused and use clear commit messages.
-3.  Test your changes before creating a Pull Request.
-4.  Explain your changes in the Pull Request description.
-5.  Review teammates' Pull Requests respectfully.
-6.  Update the related GitHub Issue and Asana task.
-7.  Never commit passwords, API keys, access tokens or private student
-    information.
+## Future Improvements
 
-## Academic Use
-
-This repository is maintained for educational use as part of the
-practical exercise:
-
-**Collaborative Project Planning and Monitoring using GitHub and Asana**
-
-Students should be able to demonstrate repository creation, issue
-tracking, labels, milestones, branches, commits, Pull Requests, task
-assignment, deadlines, dependencies and progress monitoring.
+-   Admin dashboard for managing events and registrations.
+-   Search and filter for events.
+-   Registration confirmation and email notifications.
+-   QR-code-based participant check-in.
+-   Event capacity and registration reports.
+-   Gallery and fest announcements.
+-   Improved accessibility and performance.
+-   Deployment with a custom domain.
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
-**Made for learning. Built through collaboration.**
+## Project Status
 
-*Maintained by the Student Project Team*
+**Status:** In Progress
 
-**Institution:** Add college / university name\
-**Academic Session:** Add academic session
-:::
+**Current stage:** Planning and initial repository setup.
+
+Update this status as the team completes tasks. Remove this placeholder
+and use a clear status such as `In Progress`, `Testing`, or `Completed`.
+
+## Project Links
+
+-   **GitHub Repository:**
+    `https://github.com/USERNAME/college-techfest-website`
+-   **Live Website:** Add deployment URL after publishing.
+-   **Project Board:** Add GitHub Projects / task board URL.
+-   **Design Reference:** Add Figma or design link if used.
+
+## Acknowledgement
+
+This project is developed collaboratively as a learning activity. Every
+team member contributes to planning, design, development, testing,
+documentation, or presentation.
+
+**Built by the College TechFest Website Team.**
